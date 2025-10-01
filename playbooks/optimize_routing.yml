@@ -1,0 +1,9 @@
+hosts: routers
+name: Routing Optimization
+tasks:
+- ios_config:
+    lines:
+    - ip route 0.0.0.0 0.0.0.0 GigabitEthernet0/0
+    - router ospf 1
+    - network 192.168.1.0 0.0.0.255 area 0
+  name: Update routing configuration

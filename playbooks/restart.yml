@@ -1,0 +1,6 @@
+hosts: network_devices
+name: Device Restart
+tasks:
+- ios_command:
+    commands: reload
+  name: Restart network device

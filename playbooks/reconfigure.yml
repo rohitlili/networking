@@ -1,0 +1,9 @@
+hosts: network_devices
+name: Network Device Reconfiguration
+tasks:
+- ios_config:
+    lines:
+    - interface GigabitEthernet0/1
+    - description Updated by AI Agent
+    - no shutdown
+  name: Update device configuration
